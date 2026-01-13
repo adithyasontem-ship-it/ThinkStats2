@@ -1,0 +1,2 @@
+# ThinkStats2
+I AM CREATING TO PRACTISE
